@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Madhava Krishnan | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Madhava Krishnan, B.E. Computer Science student.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== NAVBAR ========== -->
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">MK<span>.</span></a>
+  <nav>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="themeToggle" aria-label="Switch between dark and light mode">🌙</button>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- ========== HERO ========== -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-text fade-in">
+      <p class="hello">Hello, I'm</p>
+      <h1>Madhava Krishnan</h1>
+      <h2>I am a <span id="typing"></span><span class="cursor">|</span></h2>
+      <p class="lead">Third-year Computer Science student who enjoys building clean websites and exploring how machines learn.</p>
+      <div class="btn-row">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-img fade-in">
+      <img class="profile float" src="profile.jpg" alt="Profile photo of Madhava Krishnan">
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+  <div class="container">
+    <h2 class="title fade-in">About Me</h2>
+    <div class="about-grid">
+      <div class="fade-in about-photo">
+        <img class="profile" src="profile.jpg" alt="Madhava Krishnan smiling">
+      </div>
+      <div class="glass fade-in">
+        <h3>Introduction</h3>
+        <p>I'm Madhava, a B.E. Computer Science student at Sample Institute of Technology. I started with simple web pages in my first year and now build full projects that combine web design with Python and machine learning.</p>
+        <h3>Career objective</h3>
+        <p>To work as a software developer where I can build useful products, keep learning, and grow into an AI engineer.</p>
+        <h3>Interests</h3>
+        <ul class="chips">
+          <li>Web design</li><li>Machine learning</li><li>Open source</li><li>Chess</li><li>Photography</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section alt" id="skills">
+  <div class="container">
+    <h2 class="title fade-in">Skills</h2>
+    <div class="glass skills fade-in">
+      <div class="skill"><div class="skill-top"><span>HTML</span><span>90%</span></div><div class="bar"><div class="fill" data-level="90"></div></div></div>
+      <div class="skill"><div class="skill-top"><span>CSS</span><span>85%</span></div><div class="bar"><div class="fill" data-level="85"></div></div></div>
+      <div class="skill"><div class="skill-top"><span>JavaScript</span><span>75%</span></div><div class="bar"><div class="fill" data-level="75"></div></div></div>
+      <div class="skill"><div class="skill-top"><span>Python</span><span>80%</span></div><div class="bar"><div class="fill" data-level="80"></div></div></div>
+      <div class="skill"><div class="skill-top"><span>Artificial Intelligence</span><span>65%</span></div><div class="bar"><div class="fill" data-level="65"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EDUCATION ========== -->
+<section class="section" id="education">
+  <div class="container">
+    <h2 class="title fade-in">Education</h2>
+    <div class="timeline">
+      <div class="t-item fade-in">
+        <span class="t-year">2022 - 2026</span>
+        <h3>B.E. Computer Science and Engineering</h3>
+        <p>Sample Institute of Technology. CGPA: 8.6 / 10</p>
+      </div>
+      <div class="t-item fade-in">
+        <span class="t-year">2020 - 2022</span>
+        <h3>Higher Secondary (12th)</h3>
+        <p>Sample Matriculation Higher Secondary School. Score: 92%</p>
+      </div>
+      <div class="t-item fade-in">
+        <span class="t-year">2018 - 2020</span>
+        <h3>Secondary School (10th)</h3>
+        <p>Sample Matriculation Higher Secondary School. Score: 94%</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="section alt" id="projects">
+  <div class="container">
+    <h2 class="title fade-in">Projects</h2>
+    <div class="cards">
+      <article class="glass card fade-in">
+        <h3>Campus Event Finder</h3>
+        <p>A responsive website that lists college events with search and category filters.</p>
+        <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+        <a href="#" class="btn btn-primary small" data-demo>View Project</a>
+      </article>
+      <article class="glass card fade-in">
+        <h3>Study Planner Bot</h3>
+        <p>A Python tool that builds a weekly study timetable from subjects and exam dates.</p>
+        <ul class="chips"><li>Python</li><li>Tkinter</li><li>SQLite</li></ul>
+        <a href="#" class="btn btn-primary small" data-demo>View Project</a>
+      </article>
+      <article class="glass card fade-in">
+        <h3>Handwritten Digit Reader</h3>
+        <p>A small neural network that recognises handwritten digits with 97% accuracy.</p>
+        <ul class="chips"><li>Python</li><li>NumPy</li><li>TensorFlow</li></ul>
+        <a href="#" class="btn btn-primary small" data-demo>View Project</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CERTIFICATIONS ========== -->
+<section class="section" id="certifications">
+  <div class="container">
+    <h2 class="title fade-in">Certifications and Achievements</h2>
+    <div class="cards">
+      <div class="glass card fade-in"><div class="emoji">🏅</div><h3>Python for Everybody</h3><p>Online course certificate, 2024.</p></div>
+      <div class="glass card fade-in"><div class="emoji">🤖</div><h3>Intro to Machine Learning</h3><p>Completed with distinction, 2025.</p></div>
+      <div class="glass card fade-in"><div class="emoji">🏆</div><h3>Hackathon Finalist</h3><p>Top 5 of 60 teams at the college hackathon, 2025.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section alt" id="contact">
+  <div class="container">
+    <h2 class="title fade-in">Contact</h2>
+    <div class="contact-grid">
+      <div class="glass fade-in">
+        <h3>Get in touch</h3>
+        <p><strong>Email:</strong> <a href="mailto:madhava.krishnan@example.com">madhava.krishnan@example.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:+919876543210">+91 98765 43210</a></p>
+        <div class="socials">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <form class="glass fade-in" id="contactForm" novalidate>
+        <p class="demo-note">This form is a frontend demo. It does not send real emails.</p>
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="Your name">
+        <small class="error" id="nameErr"></small>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com">
+        <small class="error" id="emailErr"></small>
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message"></textarea>
+        <small class="error" id="msgErr"></small>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <p class="success" id="formSuccess" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <p>&copy; <span id="year">2026</span> Madhava Krishnan. All rights reserved.</p>
+  <div class="socials">
+    <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
